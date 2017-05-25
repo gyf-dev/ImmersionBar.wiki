@@ -1,5 +1,5 @@
 >2.1.8
-- 增加一些设置颜色的重载方法，设置颜色的时候可以更方便
+- 增加一些设置颜色的重载方法，设置颜色的时候可以更方便,比如设置状态栏可以这样设置statusBarColor(R.color.white)、statusBarColor("#ffffff")或者这样statusBarColorInt(0xff884dff)
 
 >2.1.7
 - 修复不能在魅族手机上修改状态栏字体为深色的bug
