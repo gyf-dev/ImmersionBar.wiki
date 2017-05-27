@@ -1,3 +1,7 @@
+>2.2.0
+- 修复 #11 bug，修复有导航栏的4.4手机，使用android:fitsSystemWindows="true"时底部会出现多余的空白处
+- 修复 #12 bug，修复没有导航栏的4.4手机，使用fitsSystemWindows(true)方法，导致不起作用的bug 
+
 >2.1.9
 - 修复三星GT-N7102（android 4.3）手机状态栏为白色的bug
 
