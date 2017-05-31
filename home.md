@@ -1,3 +1,7 @@
+>2.2.1
+- 修复flymeOS不能修改状态栏字体的bug
+- 增加flymeOSStatusBarFontColor()方法，修改flymeOS状态栏字体颜色
+
 >2.2.0
 - 修复 #11 bug，修复有导航栏的4.4手机，使用android:fitsSystemWindows="true"时底部会出现多余的空白处
 - 修复 #12 bug，修复没有导航栏的4.4手机，使用fitsSystemWindows(true)方法，导致不起作用的bug 
