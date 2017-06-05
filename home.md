@@ -5,7 +5,7 @@
 - 增加方法reset()，一键重置所有参数
 - 增加方法addTag(),给页面设置tag来标识这页bar的属性
 - 增加方法getTag(),根据tag恢复到某次调用时的bar属性
-- 修复在YunOS设备中闪退的bug
+- 修复在YunOS设备中调用修改状态栏字体颜色闪退的bug
 
 >2.2.1
 - 修复flymeOS不能修改状态栏字体的bug
