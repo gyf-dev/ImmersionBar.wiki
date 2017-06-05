@@ -2,6 +2,7 @@
 - 重点更新Fragment的使用，脱离依赖Activity，直接指定当前对象啦，比如ImmersionBar.with(this).init()，请参考demo
 - 增加方法titleBar()，解决布局与状态栏重叠又多一种方法啦，这种更简单
 - 增加方法supportActionBar(),在ActionBar的标题栏使用更方便
+- 增加方法statusBarDarkFont(true, 0.2f)，根据设备是否支持状态栏字体变色来显示透明度
 - 增加方法reset()，一键重置所有参数
 - 增加方法addTag(),给页面设置tag来标识这页bar的属性
 - 增加方法getTag(),根据tag恢复到某次调用时的bar属性
