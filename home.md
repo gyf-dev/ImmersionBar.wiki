@@ -1,3 +1,12 @@
+>2.2.2
+- 重点更新Fragment的使用，脱离依赖Activity，直接指定当前对象啦，比如ImmersionBar.with(this).init()，请参考demo
+- 增加方法titleBar()，解决布局与状态栏重叠又多一种方法啦，这种更简单
+- 增加方法supportActionBar(),在ActionBar的标题栏使用更方便
+- 增加方法reset()，一键重置所有参数
+- 增加方法addTag(),给页面设置tag来标识这页bar的属性
+- 增加方法getTag(),根据tag恢复到某次调用时的bar属性
+- 修复在YunOS设备中闪退的bug
+
 >2.2.1
 - 修复flymeOS不能修改状态栏字体的bug
 - 增加flymeOSStatusBarFontColor()方法，修改flymeOS状态栏字体颜色
