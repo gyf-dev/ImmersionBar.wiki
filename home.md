@@ -1,6 +1,7 @@
 >2.2.3
 - 修复部分魅族手机不能修改状态栏字体颜色的bug
 - 在ImmersionFragment类中增加immersionInit()方法
+- 优化初始化代码
 
 >2.2.2
 - 重点更新Fragment的使用，脱离依赖Activity，直接指定当前对象啦，比如ImmersionBar.with(this).init()，请参考demo
