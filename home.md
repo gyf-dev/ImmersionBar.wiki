@@ -1,6 +1,8 @@
 >2.2.3
 - 修复部分魅族手机不能修改状态栏字体颜色的bug
 - 在ImmersionFragment类中增加immersionInit()方法
+- 删除setViewSupportTransformColor(view)方法
+- 删除removeSupportView()方法
 - 优化初始化代码
 
 >2.2.2
