@@ -1,3 +1,7 @@
+>2.2.4
+- 修改底部输入框与软键盘冲突解决方法，可以直接在ImmersionBar类中调用，keyboardEnable(true)
+- 底部输入框与软键盘冲突解决方法中，增加方法KeyboardPatch.patch(this).enable();，省去指定当前布局根节点的步骤
+
 >2.2.3
 - 修复部分魅族手机不能修改状态栏字体颜色的bug
 - 在ImmersionFragment类中增加immersionEnabled()方法
