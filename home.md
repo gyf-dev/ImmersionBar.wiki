@@ -1,3 +1,8 @@
+>2.2.5
+- 增加keyboardEnable重载方法，可以指定软键盘模式了
+- 增加navigationBarEnable(true)方法，是否支持状态栏变色，默认true
+- 增加fixMarginAtBottom(false)方法，当xml里使用android:fitsSystemWindows="true"属性时,解决4.4和emui3.1手机底部有时会出现多余空白的问题，默认为false，非必须
+
 >2.2.4
 - 修改底部输入框与软键盘冲突解决方法，可以直接在ImmersionBar类中调用，keyboardEnable(true)
 - 底部输入框与软键盘冲突解决方法中，增加方法KeyboardPatch.patch(this).enable();，省去指定当前布局根节点的步骤
