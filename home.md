@@ -1,6 +1,6 @@
 >2.2.6
 - 标记ImmersionFragment为过时，如果Fragment是配合viewpager使用的话，请自行使用懒加载方式实现，或者参考demo中的[BaseLazyFragment](https://github.com/gyf-dev/ImmersionBar/tree/master/sample/src/main/java/com/gyf/immersionbar/fragment/BaseLazyFragment.java)这个类
-- 修复有可能内存溢出的问题，原因是之前destroy方法中为把Activity引用置为null
+- 修复有可能内存溢出的问题，原因是之前destroy方法中未把Activity引用置为null
 - 修复vivo手机没有导航栏还能获取导航栏的高度的问题
 - 增加navigationBarWithKitkatEnable(true)方法，是否可以修改安卓4.4和emui3.1手机导航栏颜色，默认为true
 
