@@ -3,6 +3,8 @@
 - 修复有可能内存溢出的问题，原因是之前destroy方法中未把Activity引用置为null
 - 修复vivo手机没有导航栏还能获取导航栏的高度的问题
 - 增加navigationBarWithKitkatEnable(true)方法，是否可以修改安卓4.4和emui3.1手机导航栏颜色，默认为true
+- 增加ImmersionBar.setTitleBar(this, view)静态方法
+- 增加ImmersionBar.setStatusBarView(this,view)静态方法
 
 >2.2.5
 - 增加keyboardEnable重载方法，可以指定软键盘模式了
