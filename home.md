@@ -1,3 +1,7 @@
+>2.2.7
+- 增加Dialog沉浸式，使用ImmersionBar.with(this, dialog, "tag").init();
+- 增加隐藏状态栏hideStatusBar()静态方法，因为使用hide()方法隐藏状态栏的时候，当输入框弹出，状态栏会恢复显示
+
 >2.2.6
 - 标记[ImmersionFragment](https://github.com/gyf-dev/ImmersionBar/blob/master/barlibrary/src/main/java/com/gyf/barlibrary/ImmersionFragment.java)为过时，如果Fragment是配合viewpager使用的话，请自行使用懒加载方式实现，或者参考demo中的[BaseLazyFragment](https://github.com/gyf-dev/ImmersionBar/tree/master/sample/src/main/java/com/gyf/immersionbar/fragment/BaseLazyFragment.java)这个类
 - 修复有可能内存溢出的问题，原因是之前destroy方法中未把Activity引用置为null
