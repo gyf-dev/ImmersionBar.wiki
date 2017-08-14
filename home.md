@@ -3,6 +3,7 @@
 - titleBar和静态方法setTitleBar指定的view的高度支持warp_content了
 - 增加第六种解决布局重叠问题，titleBarMarginTop()以及静态方法setTitleBarMarginTop，原理是设置view距离顶部的距离（arginTop）是状态栏的高度
 - 标记fixMarginAtBottom方法过时
+- 增加第三方框架[Fragmentation](https://github.com/YoKeyword/Fragmentation)实现沉浸式的demo
 
 >2.2.7
 - 增加Dialog沉浸式，使用ImmersionBar.with(this, dialog, "tag").init();
