@@ -1,3 +1,9 @@
+>2.2.8
+- 修复keyboardEnable方法和KeyboardPatch类导致的bug，比如界面错乱等
+- titleBar和静态方法setTitleBar指定的view的高度支持warp_content了
+- 增加第六种解决布局重叠问题，titleBarMarginTop()以及静态方法setTitleBarMarginTop，原理是设置view距离顶部的距离（arginTop）是状态栏的高度
+- 标记fixMarginAtBottom方法过时
+
 >2.2.7
 - 增加Dialog沉浸式，使用ImmersionBar.with(this, dialog, "tag").init();
 - 增加隐藏状态栏hideStatusBar()静态方法，因为使用hide()方法隐藏状态栏的时候，当输入框弹出，状态栏会恢复显示
