@@ -1,5 +1,5 @@
 >2.2.9
-- 解决2.2.8中titleBar和setTitleBar测量奥都不准确的问题
+- 解决2.2.8中titleBar和setTitleBar测量高度不准确的问题
 - 重构keyboardEnable代码，适配了华为手动隐藏导航栏后，界面底部有输入框时，弹出输入法，位置不准确的问题
 - 适配华为emui3.1或者3.0手机，手动隐藏导航栏后，导航栏背景无法消失的问题
 - 修改DialogFragment沉浸式的实现，由之前的ImmersionBar.with(this, dialog, "flag").init()，变成ImmersionBar.with(this, dialog).init()，删除了第三个参数，其他dialog不变
