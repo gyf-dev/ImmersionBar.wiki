@@ -1,3 +1,12 @@
+>2.2.9
+- 解决2.2.8中titleBar和setTitleBar测量奥都不准确的问题
+- 重构keyboardEnable代码，适配了华为手动隐藏导航栏后，界面底部有输入框时，弹出输入法，位置不准确的问题
+- 适配华为emui3.1或者3.0手机，手动隐藏导航栏后，导航栏背景无法消失的问题
+- 修改DialogFragment沉浸式的实现，由之前的ImmersionBar.with(this, dialog, "flag").init()，变成ImmersionBar.with(this, dialog).init()，删除了第三个参数，其他dialog不变
+- 增加软键盘弹出回调监听，setOnKeyboardListener()
+- 增加keyboardMode方法，单独设置软键盘模式
+- 增加fitsSystemWindows的重载方法，使用fitsSystemWindows解决布局重叠问题，如果界面支持侧滑返回，状态栏也会跟着滑动啦
+
 >2.2.8
 - 修复keyboardEnable方法和KeyboardPatch类导致的bug，比如界面错乱等
 - titleBar和静态方法setTitleBar指定的view的高度支持warp_content了
