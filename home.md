@@ -1,3 +1,12 @@
+>2.3.2
+- 重构并优化代码（重点优化android4.4与emui3手机和软键盘与输入框相关代码）
+- 适配androidP以及刘海屏
+- 增加ImmersionFragment类，让你在Fragment里使用更简单，只需要在initImmersionBar方法中实现即可，再也不需要一点点去配置了。也再不用手动调用destroy方法啦，如果没法继承ImmersionFragment类，可以参考ImmersionFragment类实现ImmersionOwner接口
+- 增加修改导航栏图标颜色的功能：navigationBarDarkIcon（）
+- 增加刘海屏的判断：hasNotchScreen（）
+- 解决部分全面屏手机与今日头条适配方案一起使用造成状态栏与布局之间有间隙的问题
+- 关于fitsSystemWindows(true)、statusBarView(view)、titleBar(view)以及titleBarMarginTop(view)方法，都是为了解决状态栏与布局顶部重叠问题，2.3.2版本也做了限制。谁是第一个调用的，就以第一个调用的为准，比如你是这样写的titleBar(view).fitsSystemWindows(true).statusBarView(view).init()，那么fitsSystemWindows(true)和statusBarView(view)将不会生效.
+
 >2.3.0
 - 解决使用插件化框架[replugin](https://github.com/Qihoo360/RePlugin)时，获得状态栏、导航栏高度以及导航栏宽度为0的问题
 - 解决华为emui3.0手机手动隐藏导航栏，导航栏背景依然可见的问题
