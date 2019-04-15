@@ -1,3 +1,14 @@
+>3.0.0-beta01
+- 全新的包名，由com.gyf.barlibrary改为com.gyf.immersionbar
+- 全新的ImmersionBar实例化实现，使用起来更方便
+- 删除destroy方法，在Activity、Fragment以及DialogFragment里使用再也不用写destroy()方法了，不过在dialog里销毁还是要destroy，则改为静态方法ImmersionBar.destroy(Activity activity,Dialog dialog)
+- 在非Activity里使用，再也不需要先在Activity里先初始化了
+- 把Fragment快速实现提取为单独的包，依赖为implementation 'com.gyf.immersionbar:immersionbar-components:3.0.0-beta01'
+- 增加kotlin扩展依赖，使用请参考demo，依赖为implementation 'com.gyf.immersionbar:immersionbar-ktx:3.0.0-beta01'
+- 增加导航栏显示与隐藏监听，目前只支持带有导航栏的小米和华为手机，设置方法为setOnNavigationBarListener(onNavigationBarListener)
+- 修复华为部分手机隐藏导航栏之后依然能获取到导航栏高度的问题
+- 修复内部方法checkFitsSystemWindows在dialog使用报空指针的问题
+
 >2.3.3
 - 增加状态栏字体和导航栏图标根据颜色自动变色（白色和黑色）方法
 - 修复今日头条适配方案一起使用造成状态栏与布局之间有间隙的问题
