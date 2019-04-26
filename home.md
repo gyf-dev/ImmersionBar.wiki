@@ -1,5 +1,5 @@
 >3.0.0-beta02
-- 调整setTitleBar和setTitleBarMarginTop为可变参数
+- 调整静态方法setTitleBar和setTitleBarMarginTop为可变参数
 
 >3.0.0-beta01
 - 全新的包名，由com.gyf.barlibrary改为com.gyf.immersionbar
