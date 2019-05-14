@@ -1,3 +1,9 @@
+>3.0.0-beta03
+- 增加setOnBarListener方法，如果设置了，第一次调用和横竖屏切换都会触发此方法，用此方法可以做一些横屏的时候控件被刘海屏遮挡的问题，具体使用参考Demo的MainActivity
+- 增加barEnable方法，是否可以沉浸式，详见方法注释
+- 增加getNotchHeight方法，获得刘海屏高度，使用见注释
+- 更新setTitleBar、setTitleBarMarginTop、setStatusBarView方法
+
 >3.0.0-beta02
 - 调整静态方法setTitleBar和setTitleBarMarginTop为可变参数
 
