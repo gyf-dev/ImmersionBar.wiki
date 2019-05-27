@@ -1,3 +1,7 @@
+>3.0.0-beta04
+- 修复titleBar里的view高度是wrap_content存在问题
+- 其他细节调整
+
 >3.0.0-beta03
 - 增加setOnBarListener方法，如果设置了，第一次调用和横竖屏切换都会触发此方法，用此方法可以做一些横屏的时候控件被刘海屏遮挡的问题，具体使用参考Demo的MainActivity
 - 增加barEnable方法，是否可以沉浸式，详见方法注释
