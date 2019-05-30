@@ -1,17 +1,17 @@
->3.0.0-beta04
+>3.0.0-beta04(2019-05-27)
 - 修复titleBar里的view高度是wrap_content存在问题
 - 其他细节调整
 
->3.0.0-beta03
+>3.0.0-beta03(2019-05-14)
 - 增加setOnBarListener方法，如果设置了，第一次调用和横竖屏切换都会触发此方法，用此方法可以做一些横屏的时候控件被刘海屏遮挡的问题，具体使用参考Demo的MainActivity
 - 增加barEnable方法，是否可以沉浸式，详见方法注释
 - 增加getNotchHeight方法，获得刘海屏高度，使用见注释
 - 更新setTitleBar、setTitleBarMarginTop、setStatusBarView方法
 
->3.0.0-beta02
+>3.0.0-beta02(2019-04-26)
 - 调整静态方法setTitleBar和setTitleBarMarginTop为可变参数
 
->3.0.0-beta01
+>3.0.0-beta01(2019-04-15)
 - 全新的包名，由com.gyf.barlibrary改为com.gyf.immersionbar
 - 全新的ImmersionBar实例化实现，使用起来更方便
 - 删除destroy方法，在Activity、Fragment以及DialogFragment里使用再也不用写destroy()方法了，不过在dialog里销毁还是要destroy，则改为静态方法ImmersionBar.destroy(Activity activity,Dialog dialog)
