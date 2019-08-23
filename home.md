@@ -1,3 +1,7 @@
+>3.0.0-beta07(2019-08-23)
+- 增强一些功能，参考[341](https://github.com/gyf-dev/ImmersionBar/issues/341)，以及静态方法setFitsSystemWindows
+- 修复内存泄漏，参考[350](https://github.com/gyf-dev/ImmersionBar/issues/350)
+- 代码结构调整
 
 >3.0.0-beta05(2019-05-31)
 - 修复issues #333 bug
