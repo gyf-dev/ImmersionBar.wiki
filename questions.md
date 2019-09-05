@@ -1,5 +1,5 @@
 ## 问题汇总
-#### 1）、为什么顶部图片没法沉浸？
+#### 1）、为什么顶部图片或者顶部布局没法沉浸？
 答：但凡当前界面使用了fitsSystemWindow相关的属性或者方法为true都没法让顶部图片沉浸，所以你就要检查你的代码了，然后删除，比如：
 - ①检查你是否使用了ImmersionBar的fitsSystemWindow(true)方法；
 - ②检查你的代码中是否调用了view的setFitsSystemWindow(true)方法；
