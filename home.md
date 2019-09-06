@@ -1,3 +1,9 @@
+>3.0.0
+- 更新说明请参考3.0.0beta系列
+- 修复3.0.0-beta07的问题，参考[382](https://github.com/gyf-dev/ImmersionBar/issues/382)
+- Fragment增加是否为唯一实例的参数（isOnly），不影响已有功能
+- Fragment增加destroy方法，可调用可不调用，不影响已有功能
+
 >3.0.0-beta07(2019-08-23)
 - 增强一些功能，参考[341](https://github.com/gyf-dev/ImmersionBar/issues/341)、statusBarDarkFont默认是0.2f了，以及静态方法setFitsSystemWindows
 - 修复内存泄漏，参考[350](https://github.com/gyf-dev/ImmersionBar/issues/350)
