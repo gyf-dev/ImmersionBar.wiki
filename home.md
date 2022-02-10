@@ -1,3 +1,11 @@
+>3.2.0
+- 迁移到AndroidX
+- 仓库迁移到mavenCentral，依赖变更，请注意
+- 适配Android 11 Api
+- 适配手势导航
+- 导航栏高度优化
+- issues bug fix
+
 >3.0.0
 - 更新说明请参考3.0.0beta系列
 - 修复3.0.0-beta07的问题，参考[382](https://github.com/gyf-dev/ImmersionBar/issues/382)
