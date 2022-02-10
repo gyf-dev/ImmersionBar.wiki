@@ -1,4 +1,4 @@
->3.2.0
+>3.2.0(2020-02-10)
 - 迁移到AndroidX
 - 仓库迁移到mavenCentral，依赖变更，请注意
 - 适配Android 11 Api
