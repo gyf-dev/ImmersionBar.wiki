@@ -1,5 +1,5 @@
 >3.2.1(2020-02-15)
-- 修复#531，#496
+- 修复[#531](https://github.com/gyf-dev/ImmersionBar/issues/531)，[#496](https://github.com/gyf-dev/ImmersionBar/issues/496)
 
 >3.2.0(2020-02-10)
 - 迁移到AndroidX
