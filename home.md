@@ -1,7 +1,7 @@
->3.2.1(2020-02-15)
+>3.2.1(2022-02-15)
 - 修复[#531](https://github.com/gyf-dev/ImmersionBar/issues/531)，[#496](https://github.com/gyf-dev/ImmersionBar/issues/496)
 
->3.2.0(2020-02-10)
+>3.2.0(2022-02-10)
 - 迁移到AndroidX
 - 仓库迁移到mavenCentral，依赖变更，请注意
 - 适配Android 11 Api
