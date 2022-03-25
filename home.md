@@ -1,3 +1,6 @@
+>3.2.2(2022-03-24)
+- 修复结合jetpack navigation使用，内存泄漏问题
+
 >3.2.1(2022-02-15)
 - 修复[#531](https://github.com/gyf-dev/ImmersionBar/issues/531)，[#496](https://github.com/gyf-dev/ImmersionBar/issues/496)
 
