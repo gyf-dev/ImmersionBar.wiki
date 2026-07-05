@@ -1,3 +1,9 @@
+>3.3.0(2026-07-05)
+- 适配Android 15以上版本状态栏和导航栏
+- 优化状态栏、导航栏高度/宽度、显隐和手势导航判断，新增 `BarProperties` ，统一获取系统栏信息，新增public static BarProperties getBarProperties(Activity activity)。
+- Dialog 场景可直接使用 `ImmersionBar.with(dialog)` / `dialog.immersionBar {}`，关闭 Dialog 时会自动销毁，手动 `destroy` 方法已标记废弃。
+- setOnBarListener(OnBarListener) //第一次调用、横竖屏切换、状态栏/导航栏显隐变化都会触发，可以用来获取BarProperties快照
+
 >3.2.2(2022-03-24)
 - 修复结合jetpack navigation使用，内存泄漏问题
 
