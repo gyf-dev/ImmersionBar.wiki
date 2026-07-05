@@ -1,3 +1,6 @@
+>3.3.1(2026-07-05)
+- 解决循环引用崩溃问题
+
 >3.3.0(2026-07-05)
 - 适配Android 15以上版本状态栏和导航栏
 - 优化状态栏、导航栏高度/宽度、显隐和手势导航判断，新增 `BarProperties` ，统一获取系统栏信息，新增public static BarProperties getBarProperties(Activity activity)。
