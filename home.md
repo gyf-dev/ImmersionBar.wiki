@@ -1,3 +1,11 @@
+>3.3.3(2026-08-01)
+- 修复 Android 15+ 键盘弹出时底部出现导航栏或黑条的问题。
+- 修复 Android 15+ 部分场景下页面内容与系统栏重叠的问题。
+- 新增 addOnKeyboardChangedListener() 和 removeOnKeyboardChangedListener()，setOnKeyboardListener() 已废弃。
+- 优化导航栏显示、隐藏、导航模式切换后的高度和状态回调。
+- 修复旧版本系统及 EMUI 3.x 导航栏状态判断问题。
+- Android 8.0+ 默认导航栏样式跟随明暗主题。
+
 >3.3.2(2026-07-24)
 - 废弃setOnxxx方法，使用addOnxxx方法替代
 - 新增StartBar和NavigationBar Bean对象
